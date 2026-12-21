@@ -1,0 +1,17 @@
+{
+ "name": "wsl_dividemix",
+ "group": "WSL_A",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above cross entropy on the noisy labels",
+ "metric": "clean test top-1 (36 classes)",
+ "value": 0.8951,
+ "chance": 0.7477,
+ "first10_loss": 3.85119,
+ "last10_loss": 2.42116,
+ "gpu_h": 0.178,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-22 07:43",
+ "notes": "DivideMix (Li et al. 2020) reduced: two networks, 2-component GMM on per-sample loss every 500 steps (co-divide), label co-refinement on the clean part, co-guessing on the noisy part, MixUp (alpha 4); 300-step CE warm-up; actual label noise 0.391; 4000 steps; seed 777"
+}
